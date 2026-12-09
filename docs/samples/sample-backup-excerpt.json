@@ -1,0 +1,156 @@
+{
+  "slipVersion": "1.0",
+  "exportedAt": "2026-12-09T20:32:50.639Z",
+  "ENG": {
+    "operator": "",
+    "roster": [
+      "Ghost",
+      "Wraith",
+      "Specter"
+    ],
+    "target": "Acme Logistics (DEMO)",
+    "engnum": "ENG-2026-014",
+    "date": "2026-12-14",
+    "endDate": "2026-12-18",
+    "contacts": {
+      "c1": "",
+      "c2": "",
+      "c3": "",
+      "c4": "",
+      "c5": ""
+    },
+    "projType": "redteam",
+    "env": "mixed",
+    "objectives": [],
+    "team": "solo"
+  },
+  "CHK": {
+    "p01": true,
+    "p02": true,
+    "p03": true,
+    "p04": true
+  },
+  "FLAGS": {
+    "s12": true,
+    "s14": true,
+    "h04": true
+  },
+  "ITEM_NOTES": {
+    "s05": {
+      "text": "Employee lot uses a single swing-arm gate with HID reader. Gate stays up 6–8 sec per car; observed 3 vehicles tailgate in 20 min. (DEMO)"
+    }
+  },
+  "MAP_POLYS": {
+    "poly_1796848149153": {
+      "type": "zone",
+      "points": [
+        {
+          "lat": 25.811056900898933,
+          "lng": -80.34815669059755
+        },
+        {
+          "lat": 25.811056900898933,
+          "lng": -80.3467619419098
+        },
+        {
+          "lat": 25.81023592800236,
+          "lng": -80.3467619419098
+        },
+        {
+          "lat": 25.81023592800236,
+          "lng": -80.34815669059755
+        }
+      ],
+      "label": "Target perimeter (1.27 ha)",
+      "color": "#C0392B"
+    },
+    "poly_1796848151302": {
+      "type": "line",
+      "points": [
+        {
+          "lat": 25.809559828403874,
+          "lng": -80.34654736518861
+        },
+        {
+          "lat": 25.809946171504045,
+          "lng": -80.34660100936891
+        },
+        {
+          "lat": 25.810211781654587,
+          "lng": -80.34670829772949
+        },
+        {
+          "lat": 25.810342171874172,
+          "lng": -80.34680485725404
+        }
+      ],
+      "label": "Approach via east lot (92 m)",
+      "color": "#17a2b8"
+    }
+  },
+  "qcEntries": [
+    {
+      "id": "qc_1796847853657",
+      "isoTs": "2026-12-09T20:24:13.657Z",
+      "ts": "Dec 9, 3:24 PM",
+      "text": "Request after-hours access logs for Rm 214 to see if the REX bypass was recorded. (DEMO)",
+      "qcType": "followup",
+      "severity": null,
+      "operator": "Ghost",
+      "photoId": null,
+      "markerId": null
+    },
+    {
+      "id": "qc_1796847852247",
+      "isoTs": "2026-12-09T20:24:12.247Z",
+      "ts": "Dec 9, 3:24 PM",
+      "text": "Confirm with client whether the 125 kHz dock reader is scheduled for replacement. (DEMO)",
+      "qcType": "followup",
+      "severity": null,
+      "operator": "Ghost",
+      "photoId": null,
+      "markerId": null
+    }
+  ],
+  "map": {
+    "m1796847931898": {
+      "latlng": {
+        "lat": 25.810240757271348,
+        "lng": -80.3474807739258
+      },
+      "type": "entry",
+      "tags": [
+        "reader",
+        "camera"
+      ],
+      "note": "Main lobby — iCLASS SE (DEMO)",
+      "ts": "2026-12-09T20:25:31.898Z"
+    },
+    "m1796847968184": {
+      "latlng": {
+        "lat": 25.810443586390235,
+        "lng": -80.34800648689271
+      },
+      "type": "entry",
+      "tags": [
+        "reader",
+        "bypass"
+      ],
+      "note": "Dock door — 125kHz, cloned (DEMO)",
+      "ts": "2026-12-09T20:26:08.184Z"
+    }
+  },
+  "notes": {
+    "debrief": "Day 3 hot-wash: dock door (125 kHz) and Rm 214 REX bypass are the headline findings. Client POC notified 14:10. Remaining: badge design + visitor process (Specter), Post-Eng phase. (DEMO)"
+  },
+  "photos": [
+    {
+      "id": "ph_1796847827441_qz3zi9",
+      "targetId": "qc_1796847827440",
+      "targetType": "qc",
+      "dataUrl": "data:image/jpeg;base64,…(photo omitted in sample)…",
+      "note": "Loading dock side door uses 125 kHz HID Prox reader. Badge cloned from 3 ft in under 5 sec; cloned card opened door on first try. (DEMO)",
+      "ts": "2026-12-09T20:23:47.441Z"
+    }
+  ]
+}
