@@ -37,7 +37,7 @@
   },
   "ITEM_NOTES": {
     "s05": {
-      "text": "Employee lot uses a single swing-arm gate with HID reader. Gate stays up 6–8 sec per car; observed 3 vehicles tailgate in 20 min. (DEMO)"
+      "text": "Employee lot uses a single swing-arm gate with HID reader. Gate stays up 6-8 sec per car; observed 3 vehicles tailgate in 20 min. (DEMO)"
     }
   },
   "MAP_POLYS": {
@@ -123,7 +123,7 @@
         "reader",
         "camera"
       ],
-      "note": "Main lobby — iCLASS SE (DEMO)",
+      "note": "Main lobby: iCLASS SE (DEMO)",
       "ts": "2026-12-09T20:25:31.898Z"
     },
     "m1796847968184": {
@@ -136,7 +136,7 @@
         "reader",
         "bypass"
       ],
-      "note": "Dock door — 125kHz, cloned (DEMO)",
+      "note": "Dock door: 125kHz, cloned (DEMO)",
       "ts": "2026-12-09T20:26:08.184Z"
     }
   },

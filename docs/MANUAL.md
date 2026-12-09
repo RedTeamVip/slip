@@ -164,7 +164,7 @@ Tap the **row** to open its details. Tap the **checkbox** to check it off.
 
 ### Going Active: the preflight gate
 
-The first time you open **Phase 05 – Active**, SLIP makes you confirm the basics first.
+The first time you open **Phase 05 (Active)**, SLIP makes you confirm the basics first.
 
 <img src="images/09-active-preflight.png" width="560" alt="Active phase preflight">
 

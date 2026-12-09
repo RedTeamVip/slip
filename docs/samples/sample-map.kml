@@ -2,10 +2,10 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>Acme Logistics (DEMO)</name>
-  <description>SLIP Export — 12/9/2026</description>
+  <description>SLIP Export · 12/9/2026</description>
   <Placemark>
-      <name>Entry Point + RFID Reader + Camera — Main lobby — iCLASS SE (DEMO)</name>
-      <description>Main lobby — iCLASS SE (DEMO)
+      <name>Entry Point + RFID Reader + Camera: Main lobby: iCLASS SE (DEMO)</name>
+      <description>Main lobby: iCLASS SE (DEMO)
 Types: Entry Point + RFID Reader + Camera
 Time: 12/9/2026, 3:25:31 PM</description>
       <Style><IconStyle><color>ff71cc2e</color><scale>1.0</scale>
@@ -14,8 +14,8 @@ Time: 12/9/2026, 3:25:31 PM</description>
       <Point><coordinates>-80.3474807739258,25.810240757271348,0</coordinates></Point>
     </Placemark>
 <Placemark>
-      <name>Entry Point + RFID Reader + Bypass Found — Dock door — 125kHz, cloned (DEMO)</name>
-      <description>Dock door — 125kHz, cloned (DEMO)
+      <name>Entry Point + RFID Reader + Bypass Found: Dock door: 125kHz, cloned (DEMO)</name>
+      <description>Dock door: 125kHz, cloned (DEMO)
 Types: Entry Point + RFID Reader + Bypass Found
 Time: 12/9/2026, 3:26:08 PM</description>
       <Style><IconStyle><color>ff71cc2e</color><scale>1.0</scale>
@@ -24,7 +24,7 @@ Time: 12/9/2026, 3:26:08 PM</description>
       <Point><coordinates>-80.34800648689271,25.810443586390235,0</coordinates></Point>
     </Placemark>
 <Placemark>
-      <name>Objective — Server room Rm 214 (DEMO)</name>
+      <name>Objective: Server room Rm 214 (DEMO)</name>
       <description>Server room Rm 214 (DEMO)
 Types: Objective
 Time: 12/9/2026, 3:26:11 PM</description>
@@ -34,7 +34,7 @@ Time: 12/9/2026, 3:26:11 PM</description>
       <Point><coordinates>-80.34721791744232,25.810516025277092,0</coordinates></Point>
     </Placemark>
 <Placemark>
-      <name>Guard Post — Guard patrol start (DEMO)</name>
+      <name>Guard Post: Guard patrol start (DEMO)</name>
       <description>Guard patrol start (DEMO)
 Types: Guard Post
 Time: 12/9/2026, 3:26:12 PM</description>
@@ -44,7 +44,7 @@ Time: 12/9/2026, 3:26:12 PM</description>
       <Point><coordinates>-80.34696578979494,25.810863731317482,0</coordinates></Point>
     </Placemark>
 <Placemark>
-      <name>Camera — NW PTZ cam (DEMO)</name>
+      <name>Camera: NW PTZ cam (DEMO)</name>
       <description>NW PTZ cam (DEMO)
 Types: Camera
 Time: 12/9/2026, 3:26:13 PM</description>
@@ -54,7 +54,7 @@ Time: 12/9/2026, 3:26:13 PM</description>
       <Point><coordinates>-80.34799575805665,25.810849243586187,0</coordinates></Point>
     </Placemark>
 <Placemark>
-      <name>Exit Point — East exit (egress) (DEMO)</name>
+      <name>Exit Point: East exit (egress) (DEMO)</name>
       <description>East exit (egress) (DEMO)
 Types: Exit Point
 Time: 12/9/2026, 3:26:16 PM</description>
@@ -64,7 +64,7 @@ Time: 12/9/2026, 3:26:16 PM</description>
       <Point><coordinates>-80.34696578979494,25.81040495229913,0</coordinates></Point>
     </Placemark>
 <Placemark>
-      <name>Note + Entry Point — Smokers door, propped (DEMO)</name>
+      <name>Note + Entry Point: Smokers door, propped (DEMO)</name>
       <description>Smokers door, propped (DEMO)
 Types: Note + Entry Point
 Time: 12/9/2026, 3:26:17 PM</description>
@@ -74,8 +74,8 @@ Time: 12/9/2026, 3:26:17 PM</description>
       <Point><coordinates>-80.34685850143434,25.8102890499502,0</coordinates></Point>
     </Placemark>
 <Placemark>
-      <name>RFID Reader + Bypass Found — Lot gate — tailgating (DEMO)</name>
-      <description>Lot gate — tailgating (DEMO)
+      <name>RFID Reader + Bypass Found: Lot gate: tailgating (DEMO)</name>
+      <description>Lot gate: tailgating (DEMO)
 Types: RFID Reader + Bypass Found
 Time: 12/9/2026, 3:26:18 PM</description>
       <Style><IconStyle><color>ffad448e</color><scale>1.0</scale>
