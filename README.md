@@ -4,6 +4,8 @@ A single-file PWA built for physical security red team engagements. Drop it on a
 
 ![Version](https://img.shields.io/badge/version-1.0-green) ![License](https://img.shields.io/badge/license-MIT-blue) ![PWA](https://img.shields.io/badge/PWA-offline--ready-orange)
 
+[![User Manual](https://img.shields.io/badge/📖_Read_the_User_Manual-2ea44f?style=for-the-badge)](docs/MANUAL.md)
+
 ---
 
 ## What it does
@@ -26,7 +28,7 @@ SLIP gives a red team operator a live map workspace for the duration of a physic
 
 ## Usage
 
-📖 **[User Manual](docs/MANUAL.md)**: phone walkthrough with annotated screenshots and sample exports.
+Full walkthrough: **[User Manual](docs/MANUAL.md)** - a phone-by-phone guide with annotated screenshots, plus sample `.json`, `.kml`, `.csv` and PDF exports in [docs/samples](docs/samples).
 
 1. Download `slip.html`
 2. Open it in any modern browser (Chrome/Safari on mobile recommended)
